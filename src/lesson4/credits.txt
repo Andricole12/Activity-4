@@ -1,0 +1,24 @@
+video: https://www.youtube.com/watch?v=YuO4WB4SwCg&pp=ygUZZWNvc3lzdGVtIGFuZCBmb29kIGNoYWlucw%3D%3D
+img: https://www.ready.gov/kids/disaster-facts/earthquakes
+
+
+
+Key Components of Food Chains and Webs
+Producers (Autotrophs): Organisms like plants that produce their own food using sunlight via photosynthesis.
+Consumers (Heterotrophs): Organisms that eat other organisms, categorized into primary (herbivores), secondary, and tertiary consumers.
+Decomposers: Bacteria and fungi that break down dead organic matter, recycling nutrients back into the soil.
+Trophic Levels: The position an organism occupies in a food chain. 
+Britannica
+Britannica
+ +6
+Differences Between Food Chains and Webs
+Food Chain: A single, linear pathway showing how energy is transferred.
+Food Web: A complex, realistic network of interconnected food chains showing all feeding relationships in an ecosystem. 
+Britannica
+Britannica
+ +4
+AI in Ecosystem and Food Chain Research
+AI and computer modeling are transforming ecology by allowing researchers to:
+Map Complex Interactions: AI aids in creating, simulating, and analyzing complex food web models.
+Predict Ecosystem Stability: Algorithms can simulate the impact of removing a species (e.g., a predator or prey) to understand potential ecosystem collapses.
+Analyze Environmental Impact: AI helps track how changes in energy flow, such as those caused by climate change, impact nutrient cycles

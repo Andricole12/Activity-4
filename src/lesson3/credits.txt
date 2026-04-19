@@ -1,0 +1,12 @@
+video: https://www.youtube.com/watch?v=SYu4Shci_3Q&pp=ygUZcGFydGljbGUgbmF0dXJlIG9mIG1hdHRlcg%3D%3D
+img: https://geniebook.com/tuition/secondary-3/physics/how-newtons-laws-motion-impact-real-life-exploring-fun-and-engaging-examples
+https://www.monash.edu/student-academic-success/physics/forces/newtons-laws
+
+
+Key Types of Newton's Laws Diagrams
+First Law (Inertia): Diagrams usually depict a stationary object (e.g., a book) or a moving object that maintains constant speed until a force is applied (e.g., a car suddenly stopping).
+Second Law (
+
+): Illustrations often show a force acting on a mass, creating acceleration, such as someone pushing a car or a soccer ball being kicked.
+Third Law (Action-Reaction): Common diagrams illustrate balanced opposing forces, such as a rocket launching, a person swimming, or a hand pushing a wall, often showing equal and opposite force vectors.
+Free Body Diagrams: These show all forces (e.g., friction, gravity, normal force) acting upon a single object, often as vectors on a block
